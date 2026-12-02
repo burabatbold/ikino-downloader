@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "layout-transition",
+        "value": "*",
+        "files": [
+          "src/app/layout/AppShell.tsx"
+        ],
+        "createdAt": "2026-12-01T07:30:21.864Z",
+        "reason": "Intentional: sliding pill nav indicator width matches movy.sx reference; element is ~40px, layout cost negligible"
+      },
+      {
+        "rule": "layout-transition",
+        "value": "*",
+        "files": [
+          "src/features/catalog/presentation/Hero.tsx"
+        ],
+        "createdAt": "2026-12-01T07:30:23.072Z",
+        "reason": "Intentional: hero dot indicator width animation matches movy.sx reference; element is ~46px, layout cost negligible"
+      }
+    ]
+  }
+}
